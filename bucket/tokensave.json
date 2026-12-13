@@ -1,29 +1,29 @@
 {
-  "version": "7.17.3",
+  "version": "7.19.1",
   "description": "Code intelligence tool that builds semantic knowledge graphs from source code",
-  "homepage": "https://github.com/aovestdipaperino/tokensave",
+  "homepage": "https://github.com/tokensave-dev/tokensave-cli",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/aovestdipaperino/tokensave/releases/download/v7.17.3/tokensave-v7.17.3-x86_64-windows.zip",
-      "hash": "302bbcf4e8edda204737e2b0e04b6bcabd60a92bdc155bcc9b22b8d79566ecf1"
+      "url": "https://github.com/tokensave-dev/tokensave-cli/releases/download/v7.19.1/tokensave-v7.19.1-x86_64-windows.zip",
+      "hash": "9a122b878c3403c15b0e7841a833be6b5820ecdf83a73c8482acd47fd2332b4c"
     },
     "arm64": {
-      "url": "https://github.com/aovestdipaperino/tokensave/releases/download/v7.17.3/tokensave-v7.17.3-aarch64-windows.zip",
-      "hash": "337783d8e63fbd58ea5ba802d433e5ab203e8521e05603284a58a706b5fb2ee4"
+      "url": "https://github.com/tokensave-dev/tokensave-cli/releases/download/v7.19.1/tokensave-v7.19.1-aarch64-windows.zip",
+      "hash": "72bffa071089d0ded411f62141a0687efe58aa7851ab5e436c377d79b4f1f797"
     }
   },
   "bin": "tokensave.exe",
   "checkver": {
-    "github": "https://github.com/aovestdipaperino/tokensave"
+    "github": "https://github.com/tokensave-dev/tokensave-cli"
   },
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/aovestdipaperino/tokensave/releases/download/v$version/tokensave-v$version-x86_64-windows.zip"
+        "url": "https://github.com/tokensave-dev/tokensave-cli/releases/download/v$version/tokensave-v$version-x86_64-windows.zip"
       },
       "arm64": {
-        "url": "https://github.com/aovestdipaperino/tokensave/releases/download/v$version/tokensave-v$version-aarch64-windows.zip"
+        "url": "https://github.com/tokensave-dev/tokensave-cli/releases/download/v$version/tokensave-v$version-aarch64-windows.zip"
       }
     }
   }
