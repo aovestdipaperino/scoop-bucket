@@ -6,11 +6,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/tokensave-dev/tokensave-cli/releases/download/v7.19.1/tokensave-v7.19.1-x86_64-windows.zip",
-      "hash": "9a122b878c3403c15b0e7841a833be6b5820ecdf83a73c8482acd47fd2332b4c"
+      "hash": "12dba64abd87ba4cdf991c69a2f7100593b6ccd209ebac4f8dbd390a7a354582"
     },
     "arm64": {
       "url": "https://github.com/tokensave-dev/tokensave-cli/releases/download/v7.19.1/tokensave-v7.19.1-aarch64-windows.zip",
-      "hash": "72bffa071089d0ded411f62141a0687efe58aa7851ab5e436c377d79b4f1f797"
+      "hash": "304b887283a53d7000919f4e9a76efae29c33d514a65436567c06c3bbdf5c980"
     }
   },
   "bin": "tokensave.exe",
